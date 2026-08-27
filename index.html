@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="法院在线服务提醒 Chrome 扩展隐私政策" />
+  <title>隐私政策｜法院在线服务提醒</title>
+  <style>
+    :root {
+      color: #1f2937;
+      background: #f5f7fb;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    main {
+      width: min(880px, calc(100% - 32px));
+      margin: 48px auto 72px;
+    }
+
+    article {
+      padding: 40px 48px 52px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 12px 36px rgb(15 23 42 / 8%);
+    }
+
+    h1 {
+      margin: 0;
+      color: #102a56;
+      font-size: 32px;
+      line-height: 1.35;
+    }
+
+    h2 {
+      margin: 38px 0 12px;
+      color: #102a56;
+      font-size: 21px;
+      line-height: 1.45;
+    }
+
+    p,
+    li {
+      font-size: 15px;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    ul {
+      margin: 10px 0;
+      padding-left: 24px;
+    }
+
+    li+li {
+      margin-top: 6px;
+    }
+
+    .meta {
+      margin-top: 8px;
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .notice {
+      margin: 24px 0 4px;
+      padding: 16px 18px;
+      border-left: 4px solid #3976db;
+      border-radius: 6px;
+      color: #334155;
+      background: #f0f6ff;
+    }
+
+    code {
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: #174a90;
+      background: #edf3ff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: .9em;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        width: min(100% - 20px, 880px);
+        margin: 16px auto 36px;
+      }
+
+      article {
+        padding: 28px 22px 36px;
+        border-radius: 10px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <article>
+      <h1>隐私政策</h1>
+      <p class="meta">适用于“法院在线服务提醒”Chrome 扩展</p>
+      <p class="meta">生效日期：2026 年 8 月 4 日</p>
+
+      <p class="notice">
+        “法院在线服务提醒”（以下简称“本扩展”）重视您的隐私。本政策说明本扩展处理哪些数据、处理目的及您的控制方式。
+      </p>
+
+      <h2>1. 扩展用途</h2>
+      <p>
+        本扩展用于帮助已登录中国法院在线服务平台的用户查看待办、私信和文书送达信息，并在有新内容时发送浏览器提醒。用户可选择启用百度 OCR 辅助识别登录验证码。
+      </p>
+
+      <h2>2. 我们处理的数据</h2>
+      <p>为提供上述功能，本扩展可能处理以下数据：</p>
+      <ul>
+        <li>用户自行填写的登录账号、密码及官网登录会话信息；</li>
+        <li>中国法院在线服务平台中与当前用户有关的待办、私信、文书送达、附件名称及相关内容；</li>
+        <li>同步间隔、登录状态时间、提醒状态和本地运行日志；</li>
+        <li>用户主动填写的百度 OCR API Key 和 Secret Key；</li>
+        <li>用户启用 OCR 功能时提交至百度 OCR 的验证码图片。</li>
+      </ul>
+
+      <h2>3. 数据的存储与传输</h2>
+      <p>
+        本扩展不运营开发者服务器，不会将上述数据上传、备份或同步至开发者服务器。扩展数据默认仅保存在用户当前浏览器的扩展本地存储中。
+      </p>
+      <p>为实现用户请求的功能，数据会在以下必要场景直接与相应服务通信：</p>
+      <ul>
+        <li><code>https://zxfw.court.gov.cn/</code>：读取用户已登录且有权访问的法院在线服务数据；</li>
+        <li><code>https://aip.baidubce.com/</code>：仅在用户自行配置并启用百度 OCR 功能后，用于识别登录验证码；</li>
+        <li>用户主动点击下载时，相关文书附件由法院在线服务平台下载至用户设备。</li>
+      </ul>
+      <p>本扩展不会出售、出租或向广告商、数据经纪商及其他无关第三方共享用户数据。</p>
+
+      <h2>4. 数据使用目的</h2>
+      <ul>
+        <li>维持官网登录状态并执行用户请求的登录辅助；</li>
+        <li>同步、展示和提醒待办、私信、文书送达及附件；</li>
+        <li>按用户设置的时间间隔执行后台同步；</li>
+        <li>响应用户主动操作下载文书附件；</li>
+        <li>在用户明确配置并启用后识别登录验证码；</li>
+        <li>保存用户偏好设置及必要的本地运行状态。</li>
+      </ul>
+      <p>本扩展不会将用户数据用于广告投放、用户画像、信用评估或与本扩展功能无关的用途。</p>
+
+      <h2>5. 权限说明</h2>
+      <ul>
+        <li><code>notifications</code>：提醒用户新的待办、私信或文书送达；</li>
+        <li><code>alarms</code>：按用户设置的时间间隔执行同步；</li>
+        <li><code>downloads</code>：响应用户主动点击，下载其有权访问的文书附件；</li>
+        <li><code>scripting</code>：仅在中国法院在线服务平台页面注入本扩展自身打包的脚本；</li>
+        <li><code>storage</code>、<code>unlimitedStorage</code>：在本地保存设置、同步状态及近期提醒记录；</li>
+        <li>主机权限：仅用于访问中国法院在线服务平台和用户主动启用的百度 OCR 官方接口。</li>
+      </ul>
+
+      <h2>6. 数据保留与删除</h2>
+      <p>
+        近期消息、待办和文书摘要会保存在本地浏览器中，并定期清理超过 90 天的记录。用户可通过卸载扩展、清除浏览器扩展数据或使用扩展内的清除功能删除本地数据。
+      </p>
+
+      <h2>7. 数据安全</h2>
+      <p>
+        本扩展使用浏览器扩展本地存储保存数据，并仅与上述必要的 HTTPS 服务通信。请妥善保管您的浏览器设备和系统账号；如设备由多人使用，建议不要保存登录密码或 OCR 密钥。
+      </p>
+
+      <h2>8. 未成年人</h2>
+      <p>本扩展不面向未成年人提供专门服务，也不主动收集未成年人的个人信息。</p>
+
+      <h2>9. 政策更新</h2>
+      <p>我们可能因功能或法律要求更新本政策。更新后的内容将在本页面发布，并更新生效日期。</p>
+
+      <h2>10. 联系我们</h2>
+      <p>
+        如对本隐私政策或数据处理有疑问，请通过 Chrome 网上应用店中本扩展的“支持”链接联系发布者。
+      </p>
+
+      <footer>© 2026 法院在线服务提醒</footer>
+    </article>
+  </main>
+</body>
+
+</html>
